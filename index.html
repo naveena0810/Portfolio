@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Naveena N | AI & ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Naveena N – Aspiring AI & Machine Learning Engineer specializing in Data Analytics, NLP, and intelligent systems."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- LOADER -->
+<div class="loader" id="loader"><div class="loader-spinner"></div></div>
+<!-- PROGRESS BAR -->
+<div class="progress-bar" id="progress-bar"></div>
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">Naveena<span>.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">🌙</button>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span> Open to Opportunities</div>
+    <h1 class="hero-title">Hi, I'm <span class="gradient-text">Naveena N</span></h1>
+    <div class="typewriter-wrap"><span id="typewriter"></span><span class="cursor">|</span></div>
+    <p class="hero-sub">Building intelligent systems, analyzing real-world data, and creating impactful AI solutions.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="8.5" data-decimal="true">0</span><span class="stat-label">CGPA</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Certifications</span></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><div class="scroll-arrow"></div></div>
+</section>
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header"><span class="section-tag">Who I Am</span><h2 class="section-title">About Me</h2></div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I am a <strong>B.E. Computer Science & Engineering (AI & ML)</strong> student with a CGPA of <strong>8.5</strong>, passionate about building intelligent, data-driven systems.</p>
+        <p>I have hands-on experience working with real-world datasets using <strong>Python, Pandas, NumPy,</strong> and <strong>Matplotlib</strong>. I enjoy solving complex problems, analyzing data, and developing AI-powered applications that create real-world impact.</p>
+        <p>I am actively seeking opportunities in <strong>AI, Machine Learning, and Data Analytics</strong> to contribute to innovative and meaningful projects.</p>
+        <div class="about-highlights">
+          <div class="highlight-card"><span class="highlight-icon">🎯</span><div><strong>Career Goal</strong><p>To become an AI Engineer and build intelligent real-world systems</p></div></div>
+          <div class="highlight-card"><span class="highlight-icon">📚</span><div><strong>Currently Learning</strong><p>Machine Learning, NLP, LLM Applications</p></div></div>
+          <div class="highlight-card"><span class="highlight-icon">📍</span><div><strong>Location</strong><p>Tamil Nadu, India</p></div></div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-card-glow">
+          <div class="profile-avatar"><span>N</span></div>
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-label">Degree</span><span class="info-val">B.E. CSE (AI & ML)</span></div>
+            <div class="info-item"><span class="info-label">CGPA</span><span class="info-val accent-text">8.5 / 10</span></div>
+            <div class="info-item"><span class="info-label">Focus</span><span class="info-val">AI · ML · Data</span></div>
+            <div class="info-item"><span class="info-label">Status</span><span class="info-val green-text">Open to Opportunities</span></div>
+          </div>
+          <div class="tech-stack-pills">
+            <span class="pill">Python</span><span class="pill">Pandas</span><span class="pill">NLP</span><span class="pill">Streamlit</span><span class="pill">ML</span><span class="pill">SQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- PROJECTS -->
+<section class="section section-dark" id="projects">
+  <div class="container">
+    <div class="section-header"><span class="section-tag">What I've Built</span><h2 class="section-title">Featured Projects</h2><p class="section-desc">Real-world projects combining AI, data analytics, and intelligent system design.</p></div>
+    <div class="projects-grid">
+      <div class="project-card" data-tilt>
+        <div class="project-img-wrap">
+          <img src="assets/project_dashboard.png" alt="Social Media Analytics Dashboard" class="project-img"/>
+          <div class="project-img-overlay"><span class="project-tag-label">Data Analytics</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-header-row"><h3 class="project-title">Social Media Analytics Dashboard</h3><span class="badge badge-featured">Featured</span></div>
+          <p class="project-desc">Built an interactive dashboard to analyze social media data and perform sentiment analysis. Processed large datasets, visualized engagement trends, and delivered insights with ~85% sentiment accuracy using TextBlob NLP.</p>
+          <div class="project-highlights">
+            <div class="proj-highlight"><span>📊</span> Real-time engagement analytics</div>
+            <div class="proj-highlight"><span>🧠</span> Sentiment Analysis (~85% accuracy)</div>
+            <div class="proj-highlight"><span>📈</span> Interactive Plotly dashboards</div>
+          </div>
+          <div class="project-stack"><span class="stack-chip">Python</span><span class="stack-chip">Pandas</span><span class="stack-chip">Streamlit</span><span class="stack-chip">Plotly</span><span class="stack-chip">TextBlob</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/naveena0810/Social-Media-Analytics-Dashboard" target="_blank" class="btn-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" data-tilt>
+        <div class="project-img-wrap">
+          <img src="assets/project_ai_brain.png" alt="AI Second Brain" class="project-img"/>
+          <div class="project-img-overlay"><span class="project-tag-label">AI / LLM</span></div>
+        </div>
+        <div class="project-body">
+          <div class="project-header-row"><h3 class="project-title">AI Second Brain</h3><span class="badge badge-ai">AI · LLM</span></div>
+          <p class="project-desc">Developed an intelligent knowledge management system that captures, organizes, and retrieves user information using AI. Features a chat-based interface, contextual understanding via vector databases, and persistent long-term memory.</p>
+          <div class="project-highlights">
+            <div class="proj-highlight"><span>💬</span> Chat-based AI interface</div>
+            <div class="proj-highlight"><span>🗄️</span> Vector database semantic search</div>
+            <div class="proj-highlight"><span>🧠</span> Persistent memory system</div>
+          </div>
+          <div class="project-stack"><span class="stack-chip">Python</span><span class="stack-chip">Streamlit</span><span class="stack-chip">NLP</span><span class="stack-chip">Vector DB</span><span class="stack-chip">LLM APIs</span></div>
+          <div class="project-actions">
+            <a href="https://github.com/naveena0810" target="_blank" class="btn-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
+            <a href="https://ai-second-brain-green.vercel.app/" target="_blank" class="btn-live">🚀 Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-header"><span class="section-tag">What I Know</span><h2 class="section-title">Skills & Technologies</h2></div>
+    <div class="skills-grid">
+      <div class="skill-category" onclick="openSkillModal(0)">
+        <div class="skill-cat-header"><span class="skill-icon">💻</span><h3>Programming</h3></div>
+        <div class="skill-pills"><span class="skill-pill">Python</span><span class="skill-pill">Java</span><span class="skill-pill">SQL</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+      <div class="skill-category" onclick="openSkillModal(1)">
+        <div class="skill-cat-header"><span class="skill-icon">📦</span><h3>Libraries & Tools</h3></div>
+        <div class="skill-pills"><span class="skill-pill">Pandas</span><span class="skill-pill">NumPy</span><span class="skill-pill">Matplotlib</span><span class="skill-pill">Streamlit</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+      <div class="skill-category" onclick="openSkillModal(2)">
+        <div class="skill-cat-header"><span class="skill-icon">🗄️</span><h3>Databases</h3></div>
+        <div class="skill-pills"><span class="skill-pill">MySQL</span><span class="skill-pill">PostgreSQL</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+      <div class="skill-category" onclick="openSkillModal(3)">
+        <div class="skill-cat-header"><span class="skill-icon">🤖</span><h3>Machine Learning</h3></div>
+        <div class="skill-pills"><span class="skill-pill">Basic ML</span><span class="skill-pill">Preprocessing</span><span class="skill-pill">NLP</span><span class="skill-pill">LLM APIs</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+      <div class="skill-category" onclick="openSkillModal(4)">
+        <div class="skill-cat-header"><span class="skill-icon">📊</span><h3>Data Analysis</h3></div>
+        <div class="skill-pills"><span class="skill-pill">Data Cleaning</span><span class="skill-pill">EDA</span><span class="skill-pill">Visualization</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+      <div class="skill-category" onclick="openSkillModal(5)">
+        <div class="skill-cat-header"><span class="skill-icon">🧩</span><h3>Concepts</h3></div>
+        <div class="skill-pills"><span class="skill-pill">Data Structures</span><span class="skill-pill">OOP</span><span class="skill-pill">Problem Solving</span></div>
+        <span class="click-hint">Click to learn more →</span>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CERTIFICATIONS -->
+<section class="section section-dark" id="certifications">
+  <div class="container">
+    <div class="section-header"><span class="section-tag">Credentials</span><h2 class="section-title">Certifications</h2></div>
+    <div class="cert-grid">
+      <div class="cert-card" onclick="openCertModal(0)"><div class="cert-icon">☁️</div><div class="cert-info"><h4>Cloud Computing</h4><span class="cert-provider">NPTEL</span><span class="cert-date">Jul – Oct 2025</span></div><div class="cert-badge">NPTEL</div></div>
+      <div class="cert-card" onclick="openCertModal(1)"><div class="cert-icon">🗄️</div><div class="cert-info"><h4>Introduction to SQL</h4><span class="cert-provider">DataCamp</span><span class="cert-date">May 2025</span></div><div class="cert-badge">DataCamp</div></div>
+      <div class="cert-card" onclick="openCertModal(2)"><div class="cert-icon">🌐</div><div class="cert-info"><h4>Cisco Packet Tracer</h4><span class="cert-provider">Coursera</span><span class="cert-date">Nov 2023</span></div><div class="cert-badge">Coursera</div></div>
+      <div class="cert-card" onclick="openCertModal(3)"><div class="cert-icon">💡</div><div class="cert-info"><h4>Design Thinking for Innovation</h4><span class="cert-provider">Coursera</span><span class="cert-date">Nov 2023</span></div><div class="cert-badge">Coursera</div></div>
+    </div>
+  </div>
+</section>
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-split reveal">
+      <div class="contact-visual">
+        <div class="contact-visual-bg"></div>
+        <div class="contact-visual-content">
+          <h2 class="contact-heading">LET'S BUILD<br><span class="gradient-text">SOMETHING GREAT</span></h2>
+          <p class="contact-subtext">Let's connect and create impactful solutions using AI, Machine Learning, and Data Analytics.</p>
+        </div>
+      </div>
+      <div class="contact-form-panel">
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder=" " />
+            <label for="name">Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder=" " />
+            <label for="email">Email</label>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" required placeholder=" " />
+            <label for="phone">Phone</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder=" " />
+            <label for="subject">Subject (optional)</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" required placeholder=" " rows="4"></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn-submit nav-cta">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 8px; vertical-align: middle;"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+          <div class="form-message" id="form-message"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer"><div class="container"><p>Designed & Built by <span class="gradient-text">Naveena N</span> · 2025</p><p class="footer-sub">Aspiring AI & Machine Learning Engineer</p></div></footer>
+<!-- MODALS -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)"><div class="modal" id="modal-content"><button class="modal-close" onclick="closeModalDirect()">✕</button><div id="modal-body"></div></div></div>
+<!-- TOAST -->
+<div class="toast" id="toast">Copied to clipboard!</div>
+<script src="script.js"></script>
+</body>
+</html>
